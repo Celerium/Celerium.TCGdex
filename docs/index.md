@@ -241,7 +241,7 @@ The module is built from the files in this repository with the scripts in the [b
 |Script                      |Description                                                                                                  |
 |----------------------------|-------------------------------------------------------------------------------------------------------------|
 |Install-Prerequisites.ps1   |Installs the latest ModuleBuilder, Pester, Microsoft.PowerShell.PlatyPS, PSScriptAnalyzer, & powershell-yaml |
-|New-PublicFunctions.ps1     |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
+|New-Command.ps1     |(PowerShell 7+) Regenerates every public function, the manifest entries, & `docs/endpoints.csv` from the spec|
 |Get-TCGdexSpec.ps1          |(PowerShell 7+) Downloads the online spec (YAML) & saves it as `docs/TCGdex-<version>.json`                  |
 |Compare-TCGdexSpec.ps1      |Compares the newest local spec in `docs` with the online spec & optionally updates it                         |
 |Invoke-ModuleBuild.ps1      |Builds the module & the spec into `build/Celerium.TCGdex/<version>`                                          |
@@ -257,7 +257,7 @@ The scripts never delete files. Public functions that are no longer generated ar
 ./build/Invoke-PesterTests.ps1 -Version 2.0.0 -BuildTarget built
 ```
 
-To support a newer version of the API, run `./build/Compare-TCGdexSpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-TCGdexSpec.ps1` to download the online spec as `docs/TCGdex-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-PublicFunctions.ps1`. The function & parameter names are defined in the `$FunctionNameMap` & `$ParameterNameMap` tables of `New-PublicFunctions.ps1`.
+To support a newer version of the API, run `./build/Compare-TCGdexSpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-TCGdexSpec.ps1` to download the online spec as `docs/TCGdex-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-Command.ps1`. The function & parameter names are defined in the `$FunctionNameMap` & `$ParameterNameMap` tables of `New-Command.ps1`.
 
 **Live tests** make a small number of real, read-only GET requests to the public API. They are excluded unless the `TCGDEX_LIVE` environment variable is set to `1` (or `TCGDEX_BASE_URI` is set) and the `Live` tag is included:
 

@@ -61,14 +61,20 @@ function Remove-TCGdexModuleSettings {
 
         if (Test-Path $TCGdexConfigPath) {
 
-            Remove-Item -Path $TCGdexConfigPath -Recurse -Force -WhatIf:$WhatIfPreference
+            if ($PSCmdlet.ShouldProcess($TCGdexConfigPath, 'Remove the Celerium.TCGdex configuration folder')) {
 
-            if ($AndVariables -and -not $WhatIfPreference) {
-                Remove-TCGdexBaseURI -Confirm:$false
-                Remove-Variable -Name 'TCGdexModuleLanguage' -Scope Global -Force -ErrorAction SilentlyContinue
-            }
+                try {
+                    Remove-Item -Path $TCGdexConfigPath -Recurse -Force -ErrorAction Stop
+                }
+                catch {
+                    Write-Error "The Celerium.TCGdex configuration folder could not be removed from [ $TCGdexConfigPath ]: $($_.Exception.Message)"
+                    return
+                }
 
-            if ($WhatIfPreference -eq $false) {
+                if ($AndVariables) {
+                    Remove-TCGdexBaseURI -Confirm:$false
+                    Remove-Variable -Name 'TCGdexModuleLanguage' -Scope Global -Force -ErrorAction SilentlyContinue
+                }
 
                 if (-not (Test-Path $TCGdexConfigPath)) {
                     Write-Output "The Celerium.TCGdex configuration folder has been removed successfully from [ $TCGdexConfigPath ]"
