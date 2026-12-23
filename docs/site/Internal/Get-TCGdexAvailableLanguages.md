@@ -21,7 +21,7 @@ Lists the languages supported by the TCGdex API
 ### __AllParameterSets
 
 ```
-Get-TCGdexAvailableLanguages
+Get-TCGdexAvailableLanguages [<CommonParameters>]
 ```
 
 ## ALIASES

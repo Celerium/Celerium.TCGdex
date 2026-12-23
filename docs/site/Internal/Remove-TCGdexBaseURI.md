@@ -21,7 +21,7 @@ Removes the TCGdex base URI global variable
 ### Destroy (Default)
 
 ```
-Remove-TCGdexBaseURI [-WhatIf] [-Confirm]
+Remove-TCGdexBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

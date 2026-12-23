@@ -21,7 +21,7 @@ Gets one cached TCGdex response or lists all unexpired cached responses
 ### __AllParameterSets
 
 ```
-Get-TCGdexCachedResponse [[-Uri] <string>]
+Get-TCGdexCachedResponse [[-Uri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

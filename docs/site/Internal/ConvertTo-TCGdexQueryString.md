@@ -21,7 +21,7 @@ Converts uri filter parameters into a query string
 ### __AllParameterSets
 
 ```
-ConvertTo-TCGdexQueryString [[-UriFilter] <hashtable>]
+ConvertTo-TCGdexQueryString [[-UriFilter] <hashtable>] [<CommonParameters>]
 ```
 
 ## ALIASES

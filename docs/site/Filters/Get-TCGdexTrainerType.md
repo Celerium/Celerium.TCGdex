@@ -22,7 +22,7 @@ Get all trainer types / Get cards by trainer type
 
 ```
 Get-TCGdexTrainerType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,7 +30,7 @@ Get-TCGdexTrainerType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>
 ```
 Get-TCGdexTrainerType [-TrainerType] <string> [-ItemsPerPage <long>] [-Page <long>]
  [-SortField <string>] [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>]
- [-AllResults] [-NoCache]
+ [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

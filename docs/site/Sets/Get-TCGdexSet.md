@@ -22,13 +22,13 @@ Get all sets / Find set by ID
 
 ```
 Get-TCGdexSet [-Filters <hashtable>] [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-TCGdexSet [-SetId] <string> [-Language <string>] [-NoCache]
+Get-TCGdexSet [-SetId] <string> [-Language <string>] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

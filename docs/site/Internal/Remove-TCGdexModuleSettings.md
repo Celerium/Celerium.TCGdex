@@ -22,6 +22,7 @@ Removes the stored TCGdex configuration folder
 
 ```
 Remove-TCGdexModuleSettings [[-TCGdexConfigPath] <string>] [-AndVariables] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

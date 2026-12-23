@@ -22,7 +22,7 @@ Get all types / Get cards by type
 
 ```
 Get-TCGdexType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-Sor
 ```
 Get-TCGdexType [-Type] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -216,24 +216,6 @@ The module has **16** public functions in **4** categories that cover all **33**
 
 The single item endpoints of the *Filters* category (such as `/rarities/{rarity}`) return the name of the attribute & the cards that have it.
 
-### Upgrading from 1.x
-
-Version 2.0.0 generates every function from the OpenAPI spec, which changes some behavior:
-
-- The base uri no longer contains the language. `Get-TCGdexBaseURI` returns `https://api.tcgdex.net/v2`, use `Get-TCGdexBaseURI -AndLanguage` for `https://api.tcgdex.net/v2/en`. A 1.x style base uri such as `https://api.tcgdex.net/v2/fr` still works, the language is moved to the module language
-- The language is set with `Add-TCGdexLanguage` (`Set-TCGdexLanguage` is an alias, it was exported but missing in 1.x) or the new `-Language` parameter of every function
-- The default base uri & language are now set when the module is imported, 1.x needed `Add-TCGdexBaseURI` before the first request
-- The ID parameters use the names of the API, such as `-CardId`, `-SetId`, `-SeriesId`, `-Rarity`, or `-EnergyType`. `-Id` still works as an alias, `Get-TCGdexCard -SetId -LocalId` is unchanged
-- An ID can no longer be piped as a string (`'swsh3-136' | Get-TCGdexCard`), pipe an object with the property instead (`[PSCustomObject]@{ CardId = 'swsh3-136' } | Get-TCGdexCard`)
-- `-AllPages` is now `-AllResults` (`-AllPages` still works as an alias)
-- `-Filters`, `-SortField`, `-SortOrder`, `-Page`, & `-ItemsPerPage` are only available on the endpoints that support them in the spec. The list endpoints of the *Filters* category (such as `Get-TCGdexType`) do not have `-Filters`, their single item endpoints do
-- `-Page` & `-ItemsPerPage` are `[int64]` values
-- `Get-TCGdexResource -Resource <path> -Id <id>` was removed. `Get-TCGdexResource` is an alias of `Invoke-TCGdexRequest`, such as `Get-TCGdexResource -Resource 'sets/swsh3'`
-- `Invoke-TCGdexRequest` now takes the API names of the query parameters in `-UriFilter` (`-Filters` is an alias), such as `@{ name = 'eq:Pikachu'; 'pagination:page' = 2 }`. The `-SortField`, `-SortOrder`, `-Page`, & `-ItemsPerPage` parameters were removed from it
-- The response cache variable is now `$TCGdexModuleResponseCache` (was `$TCGdex_ResponseCache`)
-- The module settings parameters are now `-TCGdexConfigPath` & `-TCGdexConfigFile` (the 1.x `-ConfigPath` & `-ConfigFile` names still work as aliases). The configuration file stores the language instead of the user agent
-- The OpenAPI spec moved from `Celerium.TCGdex/TCGdex.yaml` to `docs/TCGdex-2.json`. `build/Test-TCGdexOpenApiSpec.ps1` & `build/Update-TCGdexOpenApiSpec.ps1` were replaced by `build/Compare-TCGdexSpec.ps1` & `build/Get-TCGdexSpec.ps1`
-
 ### Development
 
 The module is built from the files in this repository with the scripts in the [build](https://github.com/Celerium/Celerium.TCGdex/tree/main/build) folder. The same steps are run by the GitHub Actions workflows in [.github/workflows](https://github.com/Celerium/Celerium.TCGdex/tree/main/.github/workflows).
@@ -253,8 +235,8 @@ The scripts never delete files. Public functions that are no longer generated ar
 
 ```posh
 ./build/Install-Prerequisites.ps1
-./build/Invoke-ModuleBuild.ps1 -Version 2.0.0
-./build/Invoke-PesterTests.ps1 -Version 2.0.0 -BuildTarget built
+./build/Invoke-ModuleBuild.ps1 -Version 1.0.0
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -BuildTarget built
 ```
 
 To support a newer version of the API, run `./build/Compare-TCGdexSpec.ps1` to see what changed in the online spec compared with the newest spec in `docs`. Run `./build/Get-TCGdexSpec.ps1` to download the online spec as `docs/TCGdex-<version>.json` (a different file with the same name is first copied to `build/Archive`), then run `./build/New-Command.ps1`. The function & parameter names are defined in the `$FunctionNameMap` & `$ParameterNameMap` tables of `New-Command.ps1`.
@@ -263,7 +245,7 @@ To support a newer version of the API, run `./build/Compare-TCGdexSpec.ps1` to s
 
 ```posh
 $env:TCGDEX_LIVE = '1'
-./build/Invoke-PesterTests.ps1 -Version 2.0.0 -IncludeTag Live -ExcludeTag Online
+./build/Invoke-PesterTests.ps1 -Version 1.0.0 -IncludeTag Live -ExcludeTag Online
 ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

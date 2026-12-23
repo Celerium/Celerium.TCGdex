@@ -22,7 +22,7 @@ Get all energy types / Get cards by energy type
 
 ```
 Get-TCGdexEnergyType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,7 +30,7 @@ Get-TCGdexEnergyType [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
 ```
 Get-TCGdexEnergyType [-EnergyType] <string> [-ItemsPerPage <long>] [-Page <long>]
  [-SortField <string>] [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>]
- [-AllResults] [-NoCache]
+ [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

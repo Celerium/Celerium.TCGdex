@@ -22,19 +22,20 @@ Fetch the list of cards / Find card by ID / Find card by set and local ID
 
 ```
 Get-TCGdexCard [-Filters <hashtable>] [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-TCGdexCard [-CardId] <string> [-Language <string>] [-NoCache]
+Get-TCGdexCard [-CardId] <string> [-Language <string>] [-NoCache] [<CommonParameters>]
 ```
 
 ### BySet
 
 ```
 Get-TCGdexCard [-SetId] <string> [-LocalId] <string> [-Language <string>] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

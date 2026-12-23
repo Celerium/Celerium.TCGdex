@@ -22,7 +22,7 @@ Makes an API request to the TCGdex API
 
 ```
 Invoke-TCGdexRequest [[-Method] <string>] [-ResourceURI] <string> [[-UriFilter] <hashtable>]
- [[-Language] <string>] [-AllResults] [-NoCache]
+ [[-Language] <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

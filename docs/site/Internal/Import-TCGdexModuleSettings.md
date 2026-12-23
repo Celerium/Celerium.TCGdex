@@ -22,6 +22,7 @@ Imports the TCGdex BaseURI, language, & JSON configuration information to the cu
 
 ```
 Import-TCGdexModuleSettings [[-TCGdexConfigPath] <string>] [[-TCGdexConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

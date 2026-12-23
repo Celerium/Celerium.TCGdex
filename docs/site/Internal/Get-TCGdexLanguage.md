@@ -21,7 +21,7 @@ Shows the language of the data returned by the TCGdex API
 ### __AllParameterSets
 
 ```
-Get-TCGdexLanguage
+Get-TCGdexLanguage [<CommonParameters>]
 ```
 
 ## ALIASES

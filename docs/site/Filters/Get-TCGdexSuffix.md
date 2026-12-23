@@ -22,7 +22,7 @@ Get all card suffixes / Get cards by suffix
 
 ```
 Get-TCGdexSuffix [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexSuffix [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-S
 ```
 Get-TCGdexSuffix [-Suffix] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

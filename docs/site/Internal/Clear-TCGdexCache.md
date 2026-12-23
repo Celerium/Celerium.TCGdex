@@ -21,7 +21,7 @@ Clears the cached TCGdex API responses
 ### __AllParameterSets
 
 ```
-Clear-TCGdexCache [-WhatIf] [-Confirm]
+Clear-TCGdexCache [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

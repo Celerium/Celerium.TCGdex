@@ -22,7 +22,7 @@ Get all regulation marks / Get cards by regulation mark
 
 ```
 Get-TCGdexRegulationMark [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,7 +30,7 @@ Get-TCGdexRegulationMark [-ItemsPerPage <long>] [-Page <long>] [-SortField <stri
 ```
 Get-TCGdexRegulationMark [-RegulationMark] <string> [-ItemsPerPage <long>] [-Page <long>]
  [-SortField <string>] [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>]
- [-AllResults] [-NoCache]
+ [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

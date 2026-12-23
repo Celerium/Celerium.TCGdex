@@ -22,7 +22,7 @@ Get all HP values / Get cards by HP value
 
 ```
 Get-TCGdexHP [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexHP [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortO
 ```
 Get-TCGdexHP [-HP] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

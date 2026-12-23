@@ -22,13 +22,13 @@ Get all series / Find series by ID
 
 ```
 Get-TCGdexSeries [-Filters <hashtable>] [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-TCGdexSeries [-SeriesId] <string> [-Language <string>] [-NoCache]
+Get-TCGdexSeries [-SeriesId] <string> [-Language <string>] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

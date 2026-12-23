@@ -22,7 +22,7 @@ Get all illustrators / Get cards by illustrator
 
 ```
 Get-TCGdexIllustrator [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
- [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache]
+ [-SortOrder <string>] [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,7 +30,7 @@ Get-TCGdexIllustrator [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>
 ```
 Get-TCGdexIllustrator [-Illustrator] <string> [-ItemsPerPage <long>] [-Page <long>]
  [-SortField <string>] [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>]
- [-AllResults] [-NoCache]
+ [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

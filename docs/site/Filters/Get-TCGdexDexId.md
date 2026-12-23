@@ -22,7 +22,7 @@ Get all Pokedex IDs / Get cards by Pokedex ID
 
 ```
 Get-TCGdexDexId [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexDexId [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-So
 ```
 Get-TCGdexDexId [-DexId] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

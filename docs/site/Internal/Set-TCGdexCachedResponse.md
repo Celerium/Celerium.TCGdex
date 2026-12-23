@@ -22,6 +22,7 @@ Stores a TCGdex response in the in-memory cache
 
 ```
 Set-TCGdexCachedResponse [-Uri] <string> [-Response] <Object> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Exports the TCGdex BaseURI, language, & JSON configuration information to file
 
 ```
 Export-TCGdexModuleSettings [[-TCGdexConfigPath] <string>] [[-TCGdexConfigFile] <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

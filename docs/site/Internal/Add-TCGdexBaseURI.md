@@ -21,7 +21,7 @@ Sets the base URI for the TCGdex API connection
 ### CustomUri (Default)
 
 ```
-Add-TCGdexBaseURI [[-BaseURI] <string>] [-Language <string>]
+Add-TCGdexBaseURI [[-BaseURI] <string>] [-Language <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

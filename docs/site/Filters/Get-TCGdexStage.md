@@ -22,7 +22,7 @@ Get all Pokemon stages / Get cards by stage
 
 ```
 Get-TCGdexStage [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexStage [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-So
 ```
 Get-TCGdexStage [-Stage] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

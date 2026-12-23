@@ -21,7 +21,7 @@ Shows the TCGdex base URI
 ### Index (Default)
 
 ```
-Get-TCGdexBaseURI [-AndLanguage]
+Get-TCGdexBaseURI [-AndLanguage] [<CommonParameters>]
 ```
 
 ## ALIASES

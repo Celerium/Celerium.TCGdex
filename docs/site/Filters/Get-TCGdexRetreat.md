@@ -22,7 +22,7 @@ Get all retreat costs / Get cards by retreat cost
 
 ```
 Get-TCGdexRetreat [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexRetreat [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-
 ```
 Get-TCGdexRetreat [-Retreat] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

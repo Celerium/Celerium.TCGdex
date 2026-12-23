@@ -22,7 +22,7 @@ Get all rarities / Get cards by rarity
 
 ```
 Get-TCGdexRarity [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-SortOrder <string>]
- [-Language <string>] [-AllResults] [-NoCache]
+ [-Language <string>] [-AllResults] [-NoCache] [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +30,7 @@ Get-TCGdexRarity [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>] [-S
 ```
 Get-TCGdexRarity [-Rarity] <string> [-ItemsPerPage <long>] [-Page <long>] [-SortField <string>]
  [-SortOrder <string>] [-Filters <hashtable>] [-Language <string>] [-AllResults] [-NoCache]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Sets the language of the data returned by the TCGdex API
 ### __AllParameterSets
 
 ```
-Add-TCGdexLanguage [[-Language] <string>]
+Add-TCGdexLanguage [[-Language] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES
